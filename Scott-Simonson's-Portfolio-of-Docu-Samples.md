@@ -5,3 +5,5 @@ Here is my documentation.
 | col1 | col2 | col3 |
 --- | --- | ---
 | col1 text | col2 text | col3 text |
+
+![This is an old man.](https://github.com/Ssimonson218/user-assistance-scott-simonson/blob/main/elderly-male4.jpg)
